@@ -1,0 +1,10 @@
+# Kubernetes Security Hardening Kit
+# Complete security baseline for production Kubernetes clusters
+
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: security-system
+  labels:
+    name: security-system
+    pod-security.kubernetes.io/enforce: restricted

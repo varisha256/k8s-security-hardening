@@ -1,0 +1,16 @@
+# Kubernetes manifests
+*.yaml
+!manifests/*.yaml
+!policies/*.yaml
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
